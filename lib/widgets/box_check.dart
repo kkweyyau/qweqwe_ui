@@ -1,9 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:qweqwe_ui/qweqwe_ui.dart';
 
-
-
-
 class InteractiveTwoSquares extends StatefulWidget {
   const InteractiveTwoSquares({super.key});
 
@@ -14,7 +11,6 @@ class InteractiveTwoSquares extends StatefulWidget {
 class _InteractiveTwoSquaresState extends State<InteractiveTwoSquares> {
   bool _isFirstChecked = true;
   bool _isSecondChecked = false;
-
 
   @override
   Widget build(BuildContext context) {
@@ -29,9 +25,7 @@ class _InteractiveTwoSquaresState extends State<InteractiveTwoSquares> {
             });
           },
         ),
-
         const SizedBox(height: 24),
-
         PinkCheckboxButton(
           isChecked: _isSecondChecked,
           onTap: () {
@@ -45,10 +39,6 @@ class _InteractiveTwoSquaresState extends State<InteractiveTwoSquares> {
   }
 }
 
-
-
-
-
 class PinkCheckboxButton extends StatelessWidget {
   final bool isChecked;
   final VoidCallback onTap;
@@ -59,30 +49,27 @@ class PinkCheckboxButton extends StatelessWidget {
     required this.onTap,
   });
 
-
   @override
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: onTap,
-
       behavior: HitTestBehavior.opaque,
       child: Container(
-        width: 14,
-        height: 14,
+        width: 44,
+        height: 44,
         decoration: BoxDecoration(
           border: Border.all(
             color: AppColors.accent,
-            width: 2.5,
+            width: 2.0,
           ),
-          borderRadius: BorderRadius.circular(10.0),
+          borderRadius: BorderRadius.circular(8.0),
         ),
         child: isChecked
             ? const Icon(
-              Icons.check,
-              color: AppColors.accent,
-              size: 10,
-            )
-        
+                Icons.check,
+                color: AppColors.accent,
+                size: 20,
+              )
             : null,
       ),
     );
