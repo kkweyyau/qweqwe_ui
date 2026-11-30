@@ -1,7 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:qweqwe_ui/src/app_colors.dart';
-
-
+import 'package:qweqwe_ui/qweqwe_ui.dart';
 
 
 
