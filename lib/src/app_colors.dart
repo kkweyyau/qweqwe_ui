@@ -12,4 +12,6 @@ class AppColors {
   static const Color orange = Color(0xFFFA8F2C);
   static const Color green = Color(0xFF08F403);
   static const Color yellow = Color(0xFFF4C73E);
+  //lkz ntcnf dtnjr
+  static const Color yyellow = Color(0xFFF4C73E);
 }
